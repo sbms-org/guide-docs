@@ -1,0 +1,126 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "PharmaNet Help Center",
+  "colors": {
+    "primary": "#1B5E20",
+    "light": "#4CAF50",
+    "dark": "#0D3320"
+  },
+  "favicon": "/favicon.svg",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Home",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "index",
+              "quickstart"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Customer Guide",
+        "groups": [
+          {
+            "group": "Using PharmaNet as a Customer",
+            "pages": [
+              "customer/index",
+              "customer/create-account",
+              "customer/find-products",
+              "customer/visit-pharmacies",
+              "customer/place-order",
+              "customer/track-orders",
+              "customer/manage-account"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Seller Guide",
+        "groups": [
+          {
+            "group": "Using PharmaNet as a Pharmacy",
+            "pages": [
+              "seller/index",
+              "seller/register",
+              "seller/dashboard",
+              "seller/manage-products",
+              "seller/process-orders",
+              "seller/chat-customers",
+              "seller/reports",
+              "seller/payments",
+              "seller/promotions",
+              "seller/account-settings"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Help & Support",
+        "groups": [
+          {
+            "group": "Need Help?",
+            "pages": [
+              "help/index",
+              "help/contact"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "አማርኛ",
+        "groups": [
+          {
+            "group": "መጀመሪያ ላይ",
+            "pages": [
+              "am/index",
+              "am/quickstart"
+            ]
+          },
+          {
+            "group": "የደንበኛ መመሪያ",
+            "pages": [
+              "am/customer/index",
+              "am/customer/create-account",
+              "am/customer/find-products",
+              "am/customer/visit-pharmacies",
+              "am/customer/place-order",
+              "am/customer/track-orders",
+              "am/customer/manage-account"
+            ]
+          },
+          {
+            "group": "የፋርማሲ ባለቤት መመሪያ",
+            "pages": [
+              "am/seller/index",
+              "am/seller/register",
+              "am/seller/dashboard",
+              "am/seller/manage-products",
+              "am/seller/process-orders",
+              "am/seller/chat-customers",
+              "am/seller/reports",
+              "am/seller/payments",
+              "am/seller/promotions",
+              "am/seller/account-settings"
+            ]
+          },
+          {
+            "group": "እገዛ እና ድጋፍ",
+            "pages": [
+              "am/help/index",
+              "am/help/contact"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "logo": {
+    "light": "/logo/light.svg",
+    "dark": "/logo/dark.svg"
+  }
+}
