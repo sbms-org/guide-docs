@@ -1,6 +1,6 @@
-# PharmaNet Help Center
+# ServiceBook Help Center
 
-Public documentation site for the PharmaNet platform — guides for customers and sellers on using the verified pharmacies marketplace. Fully bilingual (English + Amharic).
+Public documentation site for the ServiceBook platform — guides for customers and sellers on using the verified service providers marketplace. Fully bilingual (English + Amharic).
 
 Built with [Mintlify](https://mintlify.com).
 
@@ -17,25 +17,25 @@ Built with [Mintlify](https://mintlify.com).
 ## Content Structure
 
 ```
-pharmanet-guide-docs/
+servicebook-guide-docs/
 ├── index.mdx                    # Landing / welcome page
 ├── quickstart.mdx               # Quick start guide
 │
 ├── customer/                    # Customer guide (7 pages)
 │   ├── index.mdx
 │   ├── create-account.mdx
-│   ├── find-products.mdx
-│   ├── visit-pharmacies.mdx
-│   ├── place-order.mdx
-│   ├── track-orders.mdx
+│   ├── find-services.mdx
+│   ├── visit-service providers.mdx
+│   ├── place-booking.mdx
+│   ├── track-bookings.mdx
 │   └── manage-account.mdx
 │
 ├── seller/                      # Seller guide (10 pages)
 │   ├── index.mdx
 │   ├── register.mdx
 │   ├── dashboard.mdx
-│   ├── manage-products.mdx
-│   ├── process-orders.mdx
+│   ├── manage-services.mdx
+│   ├── process-bookings.mdx
 │   ├── chat-customers.mdx
 │   ├── reports.mdx
 │   ├── payments.mdx
@@ -64,7 +64,7 @@ pharmanet-guide-docs/
 
 1. **Home** — Getting Started
 2. **Customer Guide** — 7 pages covering the full customer journey
-3. **Seller Guide** — 10 pages covering pharmacy owner operations
+3. **Seller Guide** — 10 pages covering service provider owner operations
 4. **Help & Support** — Contact and FAQ
 5. **አማርኛ** — Full Amharic translation with 21+ pages
 
@@ -88,8 +88,8 @@ pharmanet-guide-docs/
 ## Features
 
 - **Bilingual Support** — Full English + Amharic (አማርኛ) content for both customer and seller guides
-- **Customer Guide** — Step-by-step instructions: account creation, product search, ordering, order tracking, account management
-- **Seller Guide** — Complete pharmacy owner documentation: registration, dashboard, product management, order processing, customer chat, reports, payments, promotions, account settings
+- **Customer Guide** — Step-by-step instructions: account creation, service search, bookinging, booking tracking, account management
+- **Seller Guide** — Complete service provider owner documentation: registration, dashboard, service management, booking processing, customer chat, reports, payments, promotions, account settings
 - **Help & Support** — Contact information and FAQ
 - **Responsive Design** — Mintlify handles mobile/desktop/tablet layouts
 - **Dark/Light Mode** — Automatic theme switching
@@ -110,7 +110,7 @@ pharmanet-guide-docs/
 
 ```bash
 # 1. Navigate to the project
-cd pharmanet-guide-docs
+cd servicebook-guide-docs
 
 # 2. Install Mintlify CLI globally
 npm i -g mint
@@ -134,4 +134,4 @@ Deployed via **Vercel**. Changes pushed to the default branch are deployed autom
 
 ## License
 
-Proprietary — PharmaNet, Alyah Software © 2026
+Proprietary — ServiceBook, Alyah Software © 2026

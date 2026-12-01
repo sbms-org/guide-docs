@@ -1,7 +1,7 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "PharmaNet Help Center",
+  "name": "ServiceBook Help Center",
   "colors": {
     "primary": "#1B5E20",
     "light": "#4CAF50",
@@ -26,14 +26,14 @@
         "tab": "Customer Guide",
         "groups": [
           {
-            "group": "Using PharmaNet as a Customer",
+            "group": "Using ServiceBook as a Customer",
             "pages": [
               "customer/index",
               "customer/create-account",
-              "customer/find-products",
-              "customer/visit-pharmacies",
-              "customer/place-order",
-              "customer/track-orders",
+              "customer/find-services",
+              "customer/visit-service providers",
+              "customer/place-booking",
+              "customer/track-bookings",
               "customer/manage-account"
             ]
           }
@@ -43,13 +43,13 @@
         "tab": "Seller Guide",
         "groups": [
           {
-            "group": "Using PharmaNet as a Pharmacy",
+            "group": "Using ServiceBook as a Service Provider",
             "pages": [
               "seller/index",
               "seller/register",
               "seller/dashboard",
-              "seller/manage-products",
-              "seller/process-orders",
+              "seller/manage-services",
+              "seller/process-bookings",
               "seller/chat-customers",
               "seller/reports",
               "seller/payments",
@@ -86,10 +86,10 @@
             "pages": [
               "am/customer/index",
               "am/customer/create-account",
-              "am/customer/find-products",
-              "am/customer/visit-pharmacies",
-              "am/customer/place-order",
-              "am/customer/track-orders",
+              "am/customer/find-services",
+              "am/customer/visit-service providers",
+              "am/customer/place-booking",
+              "am/customer/track-bookings",
               "am/customer/manage-account"
             ]
           },
@@ -99,8 +99,8 @@
               "am/seller/index",
               "am/seller/register",
               "am/seller/dashboard",
-              "am/seller/manage-products",
-              "am/seller/process-orders",
+              "am/seller/manage-services",
+              "am/seller/process-bookings",
               "am/seller/chat-customers",
               "am/seller/reports",
               "am/seller/payments",
