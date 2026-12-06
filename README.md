@@ -1,136 +1,64 @@
 # ServiceBook Help Center
 
-Public documentation site for the ServiceBook platform — guides for customers and sellers on using the verified service providers marketplace. Fully bilingual (English + Amharic).
+End-user documentation for the ServiceBook Management System (SBMS): a verified
+local-services marketplace. Built with [Mintlify](https://mintlify.com).
 
-Built with [Mintlify](https://mintlify.com).
+## What is covered
 
-## Tech Stack
-
-| Technology | Version |
-|---|---|
-| **Mintlify** | Latest (via `mint` CLI) |
-| **Node.js** | 18+ (specified in `.nvmrc`) |
-| **Format** | MDX + YAML frontmatter |
-| **Config** | `docs.json` |
-| **Deployment** | Vercel (automatic on push) |
-
-## Content Structure
-
-```
-servicebook-guide-docs/
-├── index.mdx                    # Landing / welcome page
-├── quickstart.mdx               # Quick start guide
-│
-├── customer/                    # Customer guide (7 pages)
-│   ├── index.mdx
-│   ├── create-account.mdx
-│   ├── find-services.mdx
-│   ├── visit-service providers.mdx
-│   ├── place-booking.mdx
-│   ├── track-bookings.mdx
-│   └── manage-account.mdx
-│
-├── seller/                      # Seller guide (10 pages)
-│   ├── index.mdx
-│   ├── register.mdx
-│   ├── dashboard.mdx
-│   ├── manage-services.mdx
-│   ├── process-bookings.mdx
-│   ├── chat-customers.mdx
-│   ├── reports.mdx
-│   ├── payments.mdx
-│   ├── promotions.mdx
-│   └── account-settings.mdx
-│
-├── help/                        # Help & support (2 pages)
-│   ├── index.mdx
-│   └── contact.mdx
-│
-├── am/                          # Full Amharic translation (አማርኛ)
-│   ├── index.mdx
-│   ├── quickstart.mdx
-│   ├── customer/                # 7 translated pages
-│   ├── seller/                  # 10 translated pages
-│   └── help/                    # 2 translated pages
-│
-├── images/                      # hero-dark.png, hero-light.png, checks-passed.png
-├── logo/                        # dark.svg, light.svg
-│
-├── docs.json                    # Mintlify configuration
-└── .env.local                   # Vercel OIDC token (deployment)
-```
-
-## Navigation Tabs (from `docs.json`)
-
-1. **Home** — Getting Started
-2. **Customer Guide** — 7 pages covering the full customer journey
-3. **Seller Guide** — 10 pages covering service provider owner operations
-4. **Help & Support** — Contact and FAQ
-5. **አማርኛ** — Full Amharic translation with 21+ pages
-
-## Branding
-
-| Property | Value |
-|---|---|
-| Primary Color | `#1B5E20` (dark green) |
-| Light Color | `#4CAF50` (green) |
-| Dark Color | `#0D3320` (dark green) |
-| Logo | Light/dark SVG variants in `logo/` |
-
-## Hardcoded Credentials (Test Purposes Only)
-
-| Key | File | Value |
+| Section | Audience | Pages |
 |---|---|---|
-| Vercel OIDC Token | `.env.local:2` | `eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6Im1yay00MzAyZWMxYjY3MGY0OGE5OGFkNjFkYWRlNGEyM2JlNyJ9...` |
+| Home | Everyone | Welcome, quick start |
+| Client Guide | Clients | Account, discovery, booking, bookings, check-in, reviews/issues/safety, account settings |
+| Provider Guide | Providers | Joining, dashboard, profile, services, bookings, check-in, work posts, settings |
+| Help & Support | Everyone | FAQ, contact |
+| አማርኛ | Amharic readers | Mirrored home, client, provider and help pages |
 
-> **⚠️**: This is a Vercel deployment token for CI/CD. Rotate before sharing the repository publicly.
+## Product facts reflected here
 
-## Features
+- Four roles: `client`, `provider`, `support_agent`, `administrator`.
+- Clients request bookings, then check in and out with provider-generated codes.
+- Providers publish services with `fixed`, `hourly`, `per_item` or `quote` pricing.
+- Work posts backed by a completed booking require recorded client consent.
+- Safety: SOS inside an active booking shares location with the safety team.
+- **No in-app payments.** Client and provider settle directly. Invoicing,
+  receipts, platform fees, commissions and payouts are out of scope.
+- No Supabase. The app talks to the SBMS API only.
 
-- **Bilingual Support** — Full English + Amharic (አማርኛ) content for both customer and seller guides
-- **Customer Guide** — Step-by-step instructions: account creation, service search, bookinging, booking tracking, account management
-- **Seller Guide** — Complete service provider owner documentation: registration, dashboard, service management, booking processing, customer chat, reports, payments, promotions, account settings
-- **Help & Support** — Contact information and FAQ
-- **Responsive Design** — Mintlify handles mobile/desktop/tablet layouts
-- **Dark/Light Mode** — Automatic theme switching
-- **Search** — Full-text search across all documentation
+## Structure
 
-## Allowed Users
+```
+guide-docs/
+├── index.mdx                  # Welcome
+├── quickstart.mdx             # Create an account, book, check in
+├── client/                    # Client handbook
+├── provider/                  # Provider handbook
+├── help/                      # FAQ and contact
+├── am/                        # Amharic mirror
+├── docs.json                  # Mintlify navigation
+└── images/, logo/             # Brand assets
+```
 
-| User Type | Access |
-|---|---|
-| **Anyone** (public) | Full read access — no authentication required |
-
-## Prerequisites
-
-- Node.js 18+
-- Mintlify CLI (`mint`)
-
-## How to Run
+## Run locally
 
 ```bash
-# 1. Navigate to the project
-cd servicebook-guide-docs
-
-# 2. Install Mintlify CLI globally
 npm i -g mint
-
-# 3. Start development server
 mint dev
 ```
 
-Preview at **http://localhost:3000**.
-
-## Development
+Preview at `http://localhost:3000`. Validate links before publishing:
 
 ```bash
-# Preview with a specific port
-mint dev --port 4000
+mint broken-links
 ```
 
-## Deployment
+## Writing rules
 
-Deployed via **Vercel**. Changes pushed to the default branch are deployed automatically. The Vercel OIDC token in `.env.local` is used for CI/CD authentication.
+- Describe what the current app does, not a roadmap.
+- Never promise payments, refunds or delivery — they are out of scope.
+- Use **client** and **provider**, not customer/seller/pharmacy.
+- Keep English and Amharic pages in sync when behaviour changes.
+- Do not hardcode real phone numbers, emails or credentials; support contact is
+  handled inside the app.
 
 ## License
 

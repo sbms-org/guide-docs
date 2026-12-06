@@ -23,38 +23,38 @@
         ]
       },
       {
-        "tab": "Customer Guide",
+        "tab": "Client Guide",
         "groups": [
           {
-            "group": "Using ServiceBook as a Customer",
+            "group": "Using ServiceBook as a Client",
             "pages": [
-              "customer/index",
-              "customer/create-account",
-              "customer/find-services",
-              "customer/visit-service providers",
-              "customer/place-booking",
-              "customer/track-bookings",
-              "customer/manage-account"
+              "client/index",
+              "client/create-account",
+              "client/find-providers",
+              "client/book-service",
+              "client/manage-bookings",
+              "client/check-in-out",
+              "client/reviews-issues",
+              "client/manage-account"
             ]
           }
         ]
       },
       {
-        "tab": "Seller Guide",
+        "tab": "Provider Guide",
         "groups": [
           {
-            "group": "Using ServiceBook as a Service Provider",
+            "group": "Using ServiceBook as a Provider",
             "pages": [
-              "seller/index",
-              "seller/register",
-              "seller/dashboard",
-              "seller/manage-services",
-              "seller/process-bookings",
-              "seller/chat-customers",
-              "seller/reports",
-              "seller/payments",
-              "seller/promotions",
-              "seller/account-settings"
+              "provider/index",
+              "provider/register",
+              "provider/dashboard",
+              "provider/setup-profile",
+              "provider/manage-services",
+              "provider/handle-bookings",
+              "provider/check-in-out",
+              "provider/work-posts",
+              "provider/account-settings"
             ]
           }
         ]
@@ -84,28 +84,28 @@
           {
             "group": "የደንበኛ መመሪያ",
             "pages": [
-              "am/customer/index",
-              "am/customer/create-account",
-              "am/customer/find-services",
-              "am/customer/visit-service providers",
-              "am/customer/place-booking",
-              "am/customer/track-bookings",
-              "am/customer/manage-account"
+              "am/client/index",
+              "am/client/create-account",
+              "am/client/find-providers",
+              "am/client/book-service",
+              "am/client/manage-bookings",
+              "am/client/check-in-out",
+              "am/client/reviews-issues",
+              "am/client/manage-account"
             ]
           },
           {
-            "group": "የፋርማሲ ባለቤት መመሪያ",
+            "group": "የአቅራቢ መመሪያ",
             "pages": [
-              "am/seller/index",
-              "am/seller/register",
-              "am/seller/dashboard",
-              "am/seller/manage-services",
-              "am/seller/process-bookings",
-              "am/seller/chat-customers",
-              "am/seller/reports",
-              "am/seller/payments",
-              "am/seller/promotions",
-              "am/seller/account-settings"
+              "am/provider/index",
+              "am/provider/register",
+              "am/provider/dashboard",
+              "am/provider/setup-profile",
+              "am/provider/manage-services",
+              "am/provider/handle-bookings",
+              "am/provider/check-in-out",
+              "am/provider/work-posts",
+              "am/provider/account-settings"
             ]
           },
           {
