@@ -1,0 +1,110 @@
+[project]
+site_name = "ServiceBook Help Center"
+site_description = "Guides and support for clients and service providers using ServiceBook."
+site_author = "ServiceBook Team"
+site_url = "https://sbms-org.github.io/guide-docs/"
+docs_dir = "docs"
+extra_css = ["style.css"]
+
+nav = [
+  { "Home" = [
+    { "Welcome" = "index.md" },
+    { "Quick Start" = "quickstart.md" },
+  ]},
+  { "Client Guide" = [
+    { "Overview" = "client/index.md" },
+    { "Create an Account" = "client/create-account.md" },
+    { "Find Providers" = "client/find-providers.md" },
+    { "Book a Service" = "client/book-service.md" },
+    { "Manage Bookings" = "client/manage-bookings.md" },
+    { "Check In and Out" = "client/check-in-out.md" },
+    { "Reviews, Issues and Safety" = "client/reviews-issues.md" },
+    { "Manage Your Account" = "client/manage-account.md" },
+  ]},
+  { "Provider Guide" = [
+    { "Overview" = "provider/index.md" },
+    { "Join as a Provider" = "provider/register.md" },
+    { "Dashboard" = "provider/dashboard.md" },
+    { "Set Up Your Profile" = "provider/setup-profile.md" },
+    { "Manage Services" = "provider/manage-services.md" },
+    { "Handle Bookings" = "provider/handle-bookings.md" },
+    { "Check In and Out" = "provider/check-in-out.md" },
+    { "Work Posts" = "provider/work-posts.md" },
+    { "Account Settings" = "provider/account-settings.md" },
+  ]},
+  { "Help & Support" = [
+    { "Frequently Asked Questions" = "help/index.md" },
+    { "Contact" = "help/contact.md" },
+  ]},
+  { "አማርኛ" = [
+    { "መጀመሪያ ላይ" = [
+      { "መግቢያ" = "am/index.md" },
+      { "ፈጣን መመሪያ" = "am/quickstart.md" },
+    ]},
+    { "የደንበኛ መመሪያ" = [
+      { "አጠቃላይ እይታ" = "am/client/index.md" },
+      { "አካውንት ይክፈቱ" = "am/client/create-account.md" },
+      { "አቅራቢዎችን ያግኙ" = "am/client/find-providers.md" },
+      { "አገልግሎት ያዙዙ" = "am/client/book-service.md" },
+      { "ቀጠሮዎችን ያስተዳድሩ" = "am/client/manage-bookings.md" },
+      { "ይመዝገቡ እና ይውጡ" = "am/client/check-in-out.md" },
+      { "ግምገማ፣ ጉዳይና ደህንነት" = "am/client/reviews-issues.md" },
+      { "አካውንትዎን ያስተዳድሩ" = "am/client/manage-account.md" },
+    ]},
+    { "የአቅራቢ መመሪያ" = [
+      { "አጠቃላይ እይታ" = "am/provider/index.md" },
+      { "እንደ አቅራቢ ይቀላቀሉ" = "am/provider/register.md" },
+      { "ዳሽቦርድ" = "am/provider/dashboard.md" },
+      { "መገለጫ ያዘጋጁ" = "am/provider/setup-profile.md" },
+      { "አገልግሎቶችን ያስተዳድሩ" = "am/provider/manage-services.md" },
+      { "ቀጠሮዎችን ያስተዳድሩ" = "am/provider/handle-bookings.md" },
+      { "ይመዝገቡ እና ይውጡ" = "am/provider/check-in-out.md" },
+      { "የስራ ልጥፎች" = "am/provider/work-posts.md" },
+      { "የአካውንት ቅንብሮች" = "am/provider/account-settings.md" },
+    ]},
+    { "እገዛ እና ድጋፍ" = [
+      { "ተደጋጋሚ ጥያቄዎች" = "am/help/index.md" },
+      { "ያግኙን" = "am/help/contact.md" },
+    ]},
+  ]},
+]
+
+[project.theme]
+language = "en"
+logo = "logo/light.svg"
+favicon = "favicon.svg"
+
+features = [
+  "navigation.footer",
+  "navigation.indexes",
+  "navigation.instant",
+  "navigation.sections",
+  "navigation.top",
+  "search.highlight",
+  "content.code.copy",
+]
+
+[[project.theme.palette]]
+scheme = "default"
+primary = "green"
+accent = "green"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+scheme = "slate"
+primary = "green"
+accent = "green"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to light mode"
+
+[project.markdown_extensions.admonition]
+[project.markdown_extensions.attr_list]
+[project.markdown_extensions.md_in_html]
+[project.markdown_extensions.toc]
+permalink = true
+[project.markdown_extensions.pymdownx.details]
+[project.markdown_extensions.pymdownx.superfences]
+custom_fences = [
+  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" }
+]

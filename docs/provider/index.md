@@ -12,14 +12,14 @@ and record check-ins. Finished work builds your rating and reputation.
 
 | Topic | What you will learn |
 |---|---|
-| [Join as a provider](/provider/register) | Create an account, add the provider role, get verified |
-| [Provider dashboard](/provider/dashboard) | Availability, stats, verification and quick actions |
-| [Set up your profile](/provider/setup-profile) | Display name, bio, experience, service radius, location |
-| [Manage services](/provider/manage-services) | Pricing models, duration, remote work, categories |
-| [Handle bookings](/provider/handle-bookings) | Accept, decline, offer, reschedule and complete jobs |
-| [Check in and out](/provider/check-in-out) | Generate arrival and completion codes |
-| [Work posts](/provider/work-posts) | Share finished jobs and request client consent |
-| [Account settings](/provider/account-settings) | Notifications, language, sessions, verification documents |
+| [Join as a provider](](register.md) | Create an account, add the provider role, get verified |
+| [Provider dashboard](](dashboard.md) | Availability, stats, verification and quick actions |
+| [Set up your profile](](setup-profile.md) | Display name, bio, experience, service radius, location |
+| [Manage services](](manage-services.md) | Pricing models, duration, remote work, categories |
+| [Handle bookings](](handle-bookings.md) | Accept, decline, offer, reschedule and complete jobs |
+| [Check in and out](](check-in-out.md) | Generate arrival and completion codes |
+| [Work posts](](work-posts.md) | Share finished jobs and request client consent |
+| [Account settings](](account-settings.md) | Notifications, language, sessions, verification documents |
 
 ## The provider journey
 
@@ -53,4 +53,4 @@ both sides have the same reference.
 - Ask happy clients for a review.
 - Publish work posts only with the client's recorded consent.
 
-Start with [Join as a provider](/provider/register).
+Start with [Join as a provider](](register.md).

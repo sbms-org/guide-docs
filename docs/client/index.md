@@ -12,13 +12,13 @@ arrives, and review the work when it is complete.
 
 | Topic | What you will learn |
 |---|---|
-| [Create your account](/client/create-account) | Sign up, verify, log in, reset a password |
-| [Find providers](/client/find-providers) | Search, categories, distance, ratings, verification |
-| [Book a service](/client/book-service) | Date, time, meeting mode, address, notes |
-| [Manage bookings](/client/manage-bookings) | Accept offers, reschedule, cancel, no-show |
-| [Check in and out](/client/check-in-out) | Arrival and completion codes, QR scanning |
-| [Reviews, issues and safety](/client/reviews-issues) | Rate work, report a problem, send SOS |
-| [Manage your account](/client/manage-account) | Profile, language, notifications, sessions |
+| [Create your account](](create-account.md) | Sign up, verify, log in, reset a password |
+| [Find providers](](find-providers.md) | Search, categories, distance, ratings, verification |
+| [Book a service](](book-service.md) | Date, time, meeting mode, address, notes |
+| [Manage bookings](](manage-bookings.md) | Accept offers, reschedule, cancel, no-show |
+| [Check in and out](](check-in-out.md) | Arrival and completion codes, QR scanning |
+| [Reviews, issues and safety](](reviews-issues.md) | Rate work, report a problem, send SOS |
+| [Manage your account](](manage-account.md) | Profile, language, notifications, sessions |
 
 ## The client journey
 
@@ -44,4 +44,4 @@ flowchart LR
 - A verified badge means the provider passed identity or trade checks at a
   stated level. It is not a guarantee of the outcome.
 
-Start with the [Quick Start](/quickstart) if you have not created an account yet.
+Start with the [Quick Start](](../quickstart.md) if you have not created an account yet.

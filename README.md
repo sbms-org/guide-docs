@@ -1,7 +1,7 @@
 # ServiceBook Help Center
 
 End-user documentation for the ServiceBook Management System (SBMS): a verified
-local-services marketplace. Built with [Mintlify](https://mintlify.com).
+local-services marketplace. Built with [Zensical](https://zensical.com).
 
 ## What is covered
 
@@ -28,28 +28,33 @@ local-services marketplace. Built with [Mintlify](https://mintlify.com).
 
 ```
 guide-docs/
-├── index.mdx                  # Welcome
-├── quickstart.mdx             # Create an account, book, check in
-├── client/                    # Client handbook
-├── provider/                  # Provider handbook
-├── help/                      # FAQ and contact
-├── am/                        # Amharic mirror
-├── docs.json                  # Mintlify navigation
-└── images/, logo/             # Brand assets
+├── zensical.toml              # Site configuration and navigation
+├── docs/
+│   ├── index.md               # Welcome
+│   ├── quickstart.md          # Create an account, book, check in
+│   ├── client/                # Client handbook
+│   ├── provider/              # Provider handbook
+│   ├── help/                  # FAQ and contact
+│   ├── am/                    # Amharic mirror
+│   └── images/, logo/         # Brand assets
+└── .github/workflows/docs.yml # GitHub Pages deployment
 ```
 
 ## Run locally
 
 ```bash
-npm i -g mint
-mint dev
+pip install zensical
+zensical serve
 ```
 
-Preview at `http://localhost:3000`. Validate links before publishing:
+Preview at `http://127.0.0.1:8000`. Build the static site with:
 
 ```bash
-mint broken-links
+zensical build
 ```
+
+GitHub Actions deploys the generated `site/` directory to GitHub Pages when
+changes are pushed to `master` or `main`.
 
 ## Writing rules
 

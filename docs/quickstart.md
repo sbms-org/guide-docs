@@ -50,6 +50,6 @@ also send an **SOS** that shares your location with the safety team.
 
 ## Next steps
 
-- [Client Guide](/client/index)
-- [Provider Guide](/provider/index)
-- [Frequently asked questions](/help/index)
+- [Client Guide](](client/index.md)
+- [Provider Guide](](provider/index.md)
+- [Frequently asked questions](](help/index.md)

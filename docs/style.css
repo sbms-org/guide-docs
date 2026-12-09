@@ -1,8 +1,8 @@
-mdx-content {
+.md-content {
   font-size: 1.125rem;
   line-height: 1.75;
 }
 
-page-title {
+.md-typeset h1 {
   font-size: 2.25rem;
 }
