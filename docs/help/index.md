@@ -9,7 +9,7 @@ description: Answers to common questions about accounts, bookings, check-in and 
 
 ### How do I create an account?
 Open the app, tap **Create account**, enter your details, choose a role and enter
-the 6-digit code sent to you. See [Create your account](/client/create-account).
+the 6-digit code sent to you. See [Create your account](](../client/create-account.md).
 
 ### I forgot my password. What now?
 Tap **Forgot password** on the login screen, verify the code sent to your phone
@@ -80,4 +80,4 @@ Only the provider, and only after the booking is confirmed and active.
 Only with your recorded consent. You can limit or withdraw consent.
 
 ## Still stuck?
-Open an issue in the app or see [Contact us](/help/contact).
+Open an issue in the app or see [Contact us](](contact.md).

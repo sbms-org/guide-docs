@@ -43,6 +43,6 @@ description: በጥቂት ደቂቃዎች አካውንት ይክፈቱ፣ አቅ
 
 ## ቀጣይ ደረጃዎች
 
-- [የደንበኛ መመሪያ](/am/client/index)
-- [የአቅራቢ መመሪያ](/am/provider/index)
-- [ተደጋጋሚ ጥያቄዎች](/am/help/index)
+- [የደንበኛ መመሪያ](](client/index.md)
+- [የአቅራቢ መመሪያ](](provider/index.md)
+- [ተደጋጋሚ ጥያቄዎች](](help/index.md)

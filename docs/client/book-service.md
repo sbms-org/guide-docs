@@ -52,7 +52,7 @@ until you tap **Request booking** again.
 
 - You receive a notification when the provider responds.
 - The booking appears under **Bookings → Active**.
-- On the day, follow [Check in and out](/client/check-in-out).
+- On the day, follow [Check in and out](](check-in-out.md).
 
 > **Payment:** agree the price with the provider and settle directly. ServiceBook
 > does not take a payment in this release.

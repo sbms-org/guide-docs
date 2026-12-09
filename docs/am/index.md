@@ -35,6 +35,6 @@ ServiceBook በዚህ ውሳኔ ውስጥ ክፍያ አያስተናግድም። 
 
 ## ይጀምሩ
 
-- [ፈጣን መመሪያ](/am/quickstart) ይከተሉ።
-- [የደንበኛ መመሪያ](/am/client/index) ወይም [የአቅራቢ መመሪያ](/am/provider/index) ያንብቡ።
-- [እገዛ እና ድጋፍ](/am/help/index) ይጎብኙ።
+- [ፈጣን መመሪያ](](quickstart.md) ይከተሉ።
+- [የደንበኛ መመሪያ](](client/index.md) ወይም [የአቅራቢ መመሪያ](](provider/index.md) ያንብቡ።
+- [እገዛ እና ድጋፍ](](help/index.md) ይጎብኙ።

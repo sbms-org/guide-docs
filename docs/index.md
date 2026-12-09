@@ -40,6 +40,6 @@ commissions and payouts are not part of the product.
 
 ## Get started
 
-- Follow the [Quick Start](/quickstart) to create an account and make a first booking.
-- Read the [Client Guide](/client/index) or [Provider Guide](/provider/index).
-- Visit [Help & Support](/help/index) for common questions and contact options.
+- Follow the [Quick Start](](quickstart.md) to create an account and make a first booking.
+- Read the [Client Guide](](client/index.md) or [Provider Guide](](provider/index.md).
+- Visit [Help & Support](](help/index.md) for common questions and contact options.
