@@ -71,8 +71,8 @@ nav = [
 
 [project.theme]
 language = "en"
-logo = "logo/light.svg"
-favicon = "favicon.svg"
+logo = "servicebook.png"
+favicon = "servicebook.png"
 
 features = [
   "navigation.footer",
