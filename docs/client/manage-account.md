@@ -31,7 +31,7 @@ The setting is stored on the device and applies immediately.
 
 Open **Profile → Settings → Notifications** to choose how you hear from us:
 
-- **Push** — booking updates, messages and reminders
+- **Push** — booking updates, messages, support replies and reminders
 - **SMS** — important account and booking alerts
 - **Email** — summaries and account notices
 - **Booking updates** — status changes on your jobs

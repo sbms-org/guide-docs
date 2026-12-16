@@ -22,6 +22,19 @@ filter by **Active**, **Completed**, **Cancelled** or **All**.
 | Declined / Cancelled / Expired | The booking will not happen |
 | No-show | One party did not attend |
 
+## Message the provider
+
+Every booking has a conversation.
+
+1. Open the booking.
+2. Tap **Message**.
+3. Send your question or update.
+
+The thread belongs to that booking, so it stays with the job instead of mixing
+with other conversations. You can edit or delete your own messages, mute
+notifications and see when your message was read. Support tickets are separate
+and are opened from **Messages → Support tickets**.
+
 ## Respond to an offer
 
 If a provider sends an offer:

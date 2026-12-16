@@ -5,21 +5,23 @@ description: Publish your services, manage bookings and build trust as a Service
 
 # Provider Guide
 
-As a provider you build a profile, publish services, respond to booking requests
-and record check-ins. Finished work builds your rating and reputation.
+As a provider you build a profile, publish services, respond to booking requests,
+message clients and record check-ins. Finished work builds your rating,
+reputation and review summary.
 
 ## What you can do
 
 | Topic | What you will learn |
 |---|---|
-| [Join as a provider](](register.md) | Create an account, add the provider role, get verified |
-| [Provider dashboard](](dashboard.md) | Availability, stats, verification and quick actions |
-| [Set up your profile](](setup-profile.md) | Display name, bio, experience, service radius, location |
-| [Manage services](](manage-services.md) | Pricing models, duration, remote work, categories |
-| [Handle bookings](](handle-bookings.md) | Accept, decline, offer, reschedule and complete jobs |
-| [Check in and out](](check-in-out.md) | Generate arrival and completion codes |
-| [Work posts](](work-posts.md) | Share finished jobs and request client consent |
-| [Account settings](](account-settings.md) | Notifications, language, sessions, verification documents |
+| [Join as a provider](register.md) | Create an account, add the provider role, get verified |
+| [Provider dashboard](dashboard.md) | Availability, stats, reviews, verification and quick actions |
+| [Set up your profile](setup-profile.md) | Display name, bio, experience, service radius, location |
+| [Manage services](manage-services.md) | Pricing models, duration, remote work, categories |
+| [Handle bookings](handle-bookings.md) | Message the client, accept, decline, offer, reschedule and complete jobs |
+| [Check in and out](check-in-out.md) | Generate arrival and completion codes |
+| [Work posts](work-posts.md) | Share finished jobs and request client consent |
+| [Messages and support](messages.md) | Booking chat, support tickets, staff-only notes |
+| [Account settings](account-settings.md) | Notifications, language, sessions, verification documents |
 
 ## The provider journey
 
@@ -36,6 +38,7 @@ flowchart LR
   H --> I[Completion code]
   I --> J[Request review]
   J --> K[Publish work post]
+  K --> L[Review summary updates]
 ```
 
 ## How you get paid
@@ -48,9 +51,9 @@ both sides have the same reference.
 
 - Complete your profile and keep availability accurate.
 - Submit identity and trade documents for verification.
-- Respond to requests quickly and communicate changes early.
+- Respond to requests and messages quickly and communicate changes early.
 - Record arrival and completion check-ins.
 - Ask happy clients for a review.
 - Publish work posts only with the client's recorded consent.
 
-Start with [Join as a provider](](register.md).
+Start with [Join as a provider](register.md).

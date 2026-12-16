@@ -20,6 +20,19 @@ and any client note.
 Respond quickly. Slow replies are the most common reason clients choose someone
 else.
 
+## Message the client
+
+Every booking has a conversation.
+
+1. Open the booking.
+2. Tap **Message**.
+3. Send your update.
+
+The thread is tied to that booking. Use it to confirm arrival, access details or a
+small change. You can edit or delete your own messages, mute notifications and
+see read state. Keep price and time changes in the booking itself, not only in
+chat.
+
 ## Offers
 
 If the scope or price differs, send an offer from the booking:

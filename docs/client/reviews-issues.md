@@ -5,6 +5,17 @@ description: Rate completed work, report a problem and use SOS during an active 
 
 # Reviews, Issues and Safety
 
+## Read what other clients say
+
+Every provider profile shows all published client reviews below **Services**.
+Above the list is an **AI review summary** that describes what clients highlight
+— strengths, recurring feedback and things to know before booking.
+
+- If the provider has no summary yet, tap **Summarize reviews**.
+- If a summary already exists, **Regenerate** refreshes it.
+- A **New reviews** chip means the reviews changed since the summary was saved.
+- The summary is generated from published reviews only and is not a guarantee.
+
 ## Leave a review
 
 After a booking is completed you can rate the provider on four dimensions:
@@ -16,6 +27,35 @@ After a booking is completed you can rate the provider on four dimensions:
 
 Add a short comment. Reviews are public and help other clients choose. Be
 specific and fair; do not include private contact details.
+
+Your review also feeds the provider's rating and the AI summary other clients
+see.
+
+## Message your provider
+
+Use **Message** on a booking to open the booking conversation.
+
+1. Open **Bookings** and select the job.
+2. Tap **Message**.
+3. Type your question and send it.
+
+The conversation is tied to that booking, so it stays with the job. You can edit
+or delete your own messages, mute notifications, and see read state. Do not share
+phone numbers or addresses in chat until you are comfortable doing so.
+
+## Support tickets
+
+Support tickets are separate from booking chat. Use them when you need help from
+ServiceBook staff.
+
+1. Open **Messages → Support tickets**, or **Support** in the app.
+2. Tap **New ticket** (or open the booking and choose **Report a problem**).
+3. Add a clear title, describe what happened, and choose a priority.
+4. Send it and follow the thread.
+
+Support replies arrive as notifications. You can edit or delete your own ticket
+messages and close or reopen the ticket. Internal notes written by staff are never
+shown to you.
 
 ## Report a problem
 

@@ -19,6 +19,7 @@ nav = [
     { "Manage Bookings" = "client/manage-bookings.md" },
     { "Check In and Out" = "client/check-in-out.md" },
     { "Reviews, Issues and Safety" = "client/reviews-issues.md" },
+    { "Messages and Support" = "client/messages.md" },
     { "Manage Your Account" = "client/manage-account.md" },
   ]},
   { "Provider Guide" = [
@@ -30,6 +31,7 @@ nav = [
     { "Handle Bookings" = "provider/handle-bookings.md" },
     { "Check In and Out" = "provider/check-in-out.md" },
     { "Work Posts" = "provider/work-posts.md" },
+    { "Messages and Support" = "provider/messages.md" },
     { "Account Settings" = "provider/account-settings.md" },
   ]},
   { "Help & Support" = [
@@ -49,6 +51,7 @@ nav = [
       { "ቀጠሮዎችን ያስተዳድሩ" = "am/client/manage-bookings.md" },
       { "ይመዝገቡ እና ይውጡ" = "am/client/check-in-out.md" },
       { "ግምገማ፣ ጉዳይና ደህንነት" = "am/client/reviews-issues.md" },
+      { "መልእክቶችና ድጋፍ" = "am/client/messages.md" },
       { "አካውንትዎን ያስተዳድሩ" = "am/client/manage-account.md" },
     ]},
     { "የአቅራቢ መመሪያ" = [
@@ -60,6 +63,7 @@ nav = [
       { "ቀጠሮዎችን ያስተዳድሩ" = "am/provider/handle-bookings.md" },
       { "ይመዝገቡ እና ይውጡ" = "am/provider/check-in-out.md" },
       { "የስራ ልጥፎች" = "am/provider/work-posts.md" },
+      { "መልእክቶችና ድጋፍ" = "am/provider/messages.md" },
       { "የአካውንት ቅንብሮች" = "am/provider/account-settings.md" },
     ]},
     { "እገዛ እና ድጋፍ" = [

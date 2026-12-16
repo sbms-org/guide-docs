@@ -21,7 +21,8 @@ has granted it to you.
 1. Open **Discover**.
 2. Pick a category such as *Home & Technical* or *Personal & Beauty*.
 3. Search by service or provider name, or use **Near me**.
-4. Open a profile to compare services, prices, ratings and verification.
+4. Open a profile to compare services, prices, ratings, reviews, the AI summary
+   and verification.
 
 ## 3. Send a booking request
 
@@ -33,7 +34,8 @@ has granted it to you.
 5. Add a short note if the provider needs more detail.
 6. Tap **Request booking**.
 
-The provider will accept, decline, or propose a new time.
+The provider will accept, decline, or propose a new time. Use **Message** on the
+booking to ask a question while you wait.
 
 ## 4. Check in and out
 
@@ -43,13 +45,14 @@ record the arrival. After the work is finished, repeat with the completion code.
 ## 5. Review and get help
 
 Rate the work on quality, punctuality, communication and value. If something
-goes wrong, open an issue from the booking. Inside an active booking you can
-also send an **SOS** that shares your location with the safety team.
+goes wrong, open a support ticket from the booking or **Messages → Support
+tickets**. Inside an active booking you can also send an **SOS** that shares your
+location with the safety team.
 
 > **No in-app payment.** Pay the provider directly using the amount you agreed.
 
 ## Next steps
 
-- [Client Guide](](client/index.md)
-- [Provider Guide](](provider/index.md)
-- [Frequently asked questions](](help/index.md)
+- [Client Guide](client/index.md)
+- [Provider Guide](provider/index.md)
+- [Frequently asked questions](help/index.md)

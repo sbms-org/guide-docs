@@ -17,6 +17,28 @@ one screen.
 - **Quick actions** — edit profile, add service, bookings, work posts.
 - **Services** — your published services with price and duration.
 
+## Reviews and your public profile
+
+Clients see every published review on your profile, plus an **AI review summary**
+above the list. The summary is generated from your published reviews and is
+refreshed when reviews change.
+
+- Your side of the story is the job itself: deliver well and communicate.
+- Replies in booking chat and support tickets are not part of the summary.
+- A strong summary highlights punctuality, communication and value, so those are
+  worth protecting.
+- If a review looks wrong, report it through support rather than arguing in chat.
+
+## Messages
+
+Booking chat and support tickets are separate.
+
+- **Booking chat** — reply to clients about a specific job from **Bookings →
+  Message**.
+- **Support tickets** — follow tickets you reported or that belong to your
+  bookings from **Support**.
+- Internal support notes are never shown to you or the client.
+
 ## Daily routine
 
 1. Check **Accepting bookings** is on if you want new work.

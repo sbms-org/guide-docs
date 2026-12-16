@@ -9,7 +9,7 @@ description: Answers to common questions about accounts, bookings, check-in and 
 
 ### How do I create an account?
 Open the app, tap **Create account**, enter your details, choose a role and enter
-the 6-digit code sent to you. See [Create your account](](../client/create-account.md).
+the 6-digit code sent to you. See [Create your account](../client/create-account.md).
 
 ### I forgot my password. What now?
 Tap **Forgot password** on the login screen, verify the code sent to your phone
@@ -62,8 +62,23 @@ Grant camera permission in phone settings, or type the 6 digits instead.
 After the booking is completed. You rate quality, punctuality, communication and
 value.
 
+### What is the "What other clients say" summary?
+It is an AI summary of the provider's published reviews. Open a provider profile
+to read it below Services. If it does not exist yet, tap **Summarize reviews**;
+if it exists, **Regenerate** refreshes it. The summary is guidance built only from
+reviews, not a guarantee.
+
+### How do I message a provider?
+Open the booking and tap **Message**. Booking chat stays with that job. See
+[Messages and support](../client/messages.md).
+
+### What is a support ticket?
+A private conversation with ServiceBook staff. Open **Messages → Support tickets**
+or the **Support** tab, then **New ticket**. Tickets are separate from booking
+chat, and staff-only internal notes are never shown to you.
+
 ### How do I report a problem?
-Open the booking and tap **Report a problem**, or use **Support → New issue**.
+Open the booking and tap **Report a problem**, or use **Support → New ticket**.
 Support replies in a private thread.
 
 ### What does SOS do?
@@ -79,5 +94,9 @@ Only the provider, and only after the booking is confirmed and active.
 ### Can a provider post photos of my home?
 Only with your recorded consent. You can limit or withdraw consent.
 
+### Who can see my support ticket?
+You, support staff, and anyone on the booking a ticket is linked to. Internal
+notes are staff-only. Booking chat is visible only to you and the provider.
+
 ## Still stuck?
-Open an issue in the app or see [Contact us](](contact.md).
+Open a ticket in the app or see [Contact us](contact.md).

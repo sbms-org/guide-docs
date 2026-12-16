@@ -8,8 +8,8 @@ local-services marketplace. Built with [Zensical](https://zensical.com).
 | Section | Audience | Pages |
 |---|---|---|
 | Home | Everyone | Welcome, quick start |
-| Client Guide | Clients | Account, discovery, booking, bookings, check-in, reviews/issues/safety, account settings |
-| Provider Guide | Providers | Joining, dashboard, profile, services, bookings, check-in, work posts, settings |
+| Client Guide | Clients | Account, discovery, reviews + AI summary, booking, bookings, check-in, messages/support, account settings |
+| Provider Guide | Providers | Joining, dashboard, profile, services, bookings, check-in, work posts, messages/support, settings |
 | Help & Support | Everyone | FAQ, contact |
 | አማርኛ | Amharic readers | Mirrored home, client, provider and help pages |
 
@@ -18,6 +18,10 @@ local-services marketplace. Built with [Zensical](https://zensical.com).
 - Four roles: `client`, `provider`, `support_agent`, `administrator`.
 - Clients request bookings, then check in and out with provider-generated codes.
 - Providers publish services with `fixed`, `hourly`, `per_item` or `quote` pricing.
+- Provider profiles show every published client review and a cached AI summary
+  generated from those reviews (Cloudflare Workers AI).
+- Booking chat and support tickets are separate; staff-only notes never appear in
+  booking chat.
 - Work posts backed by a completed booking require recorded client consent.
 - Safety: SOS inside an active booking shares location with the safety team.
 - **No in-app payments.** Client and provider settle directly. Invoicing,
